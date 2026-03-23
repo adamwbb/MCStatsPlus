@@ -1,0 +1,8 @@
+/target/
+/.idea/
+*.class
+*.jar
+.project
+.classpath
+.settings/
+/bin/

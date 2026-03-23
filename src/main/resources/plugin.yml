@@ -1,0 +1,28 @@
+name: MCStatsPlus
+version: 1.0
+main: com.webbservermc.mcstatsplus.MCStatsPlus
+api-version: '1.21'
+author: adamwbb
+description: Expanded comprehensive statistic tracker with MySQL and local JSON fallback.
+softdepend: [Vault]
+
+libraries:
+  - com.zaxxer:HikariCP:5.1.0
+  - com.mysql:mysql-connector-j:8.3.0
+
+commands:
+  mcstats:
+    description: Main command for MCStatsPlus.
+    usage: /mcstats <me|status|reload|sync|syncall>
+    permission: mcstats.player
+    permission-message: §cYou do not have permission to use MCStatsPlus commands.
+
+permissions:
+  mcstats.player:
+    description: Allows players to view their own statistics via /mcstats me.
+    default: true
+  mcstats.admin:
+    description: Allows use of administrative commands (status, reload, sync, syncall).
+    default: op
+    children:
+      mcstats.player: true

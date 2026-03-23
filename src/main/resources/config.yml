@@ -1,0 +1,12 @@
+# MCStatsPlus Config
+mysql:
+  host: "localhost"
+  port: 3306
+  user: "root"
+  pass: "password"
+  database: "mcstatsplus"
+  table-prefix: "mcs_"
+  use-local-fallback: true
+
+# How often (in minutes) to sync all online players to the DB
+save-interval: 5
